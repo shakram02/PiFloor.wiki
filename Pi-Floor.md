@@ -1,1 +1,0 @@
-PiFloor is a research project that's under the HCI umbrella. It aims to provide a different education style to underprivileged communities
